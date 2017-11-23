@@ -2,10 +2,23 @@
 
 _Primeiramente, gostaríamos de agradecer a TODOS pelo feedback e críticas muito construtivas que recebemos <3_
 * [Link para o formulário](https://docs.google.com/forms/d/19wJ7bhD9ciH7KZSqN95sNwG2cHYaesw11hu1bet9a6I/edit#responses) 
+* [Documentação de testes. Objetivos, tarefas, metodologia escolhida, etc...](https://docs.google.com/document/d/1E1Qvbf3-o2orfCc8LzJYqpxVHHKG8ki3d4CeBpPYk5E/edit)  
 
-***
+***  
+
+Após as tarefas serem realizadas, foi pedido aos usuários que respondessem ao questionário que se encontrava dentro do próprio sistema. Inicialmente foi pedido a opinião dos usuários quanto a dificuldade em realizar suas tarefas. Abaixo você pode conferir as respostas:  
+
+![Tarefa 1](https://i.imgur.com/ou4Mf4d.jpg)  
 
 
+![Tarefa 2](https://i.imgur.com/YNX8Z0g.jpg)  
+
+
+![Tarefa 3](https://i.imgur.com/nONWmSF.jpg)
+
+***  
+
+_Abaixo encontram-se as sugestões dos usuários quanto a usabilidade do sistema:_
 
 
 * _Posicionamento dos elementos, cores, fontes estão bem posicionados e escolhidos. Em alguns formulários o placeholder não desapareceu ao ganhar o foco do cursor._  
