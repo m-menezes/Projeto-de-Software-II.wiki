@@ -6,5 +6,5 @@
 ***
 ## Analytics
 #### 28/11/2017 - 04/12/2017
-[Visão geral do público-alvo](https://drive.google.com/file/d/1R6Tc1v3Qfhc1RSlpBgR5_Rl8g_HGV6AP/view?usp=sharing)<br>
-[Todos os dados](https://drive.google.com/file/d/1sMiE7E00kmkEUd31x9Zs-YjQIXbWHSSX/view?usp=sharing)
+[Visão geral do público-alvo](https://drive.google.com/file/d/1t-K5wEDIRmZIHL0HiSaC_G4AsY13z430/view?usp=sharing)<br>
+[Todos os dados](https://drive.google.com/file/d/1xgSXGqvBx6_AiXFTWwjWP99xU1fnDton/view?usp=sharing)
